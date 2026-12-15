@@ -6,6 +6,8 @@ on:
     paths:
       - "docs/**"
       - "zensical.toml"
+      - "README.md"
+      - "20*/**"
       - ".github/workflows/docs.yml"
   workflow_dispatch: {}
 

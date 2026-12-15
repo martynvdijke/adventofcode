@@ -1,6 +1,11 @@
 *.txt
+input*.txt
 openspec/
 .opencode/
+
+# Build artifacts
+target/
+2022/day1/main
 
 # Zensical build output
 site/
